@@ -1,0 +1,92 @@
+{
+  "albumes": [
+    {
+      "id": 1,
+      "titulo": "Lush",
+      "anio": 2012,
+      "discografica": "Autoeditado",
+      "tipo": "estudio",
+      "producidoPorHyland": false,
+      "cancionMasEscuchada": "Liquid Smooth",
+      "cancionFavorita": "Brand New City",
+      "descripcion": ""
+    },
+    {
+      "id": 2,
+      "titulo": "Retired from Sad, New Career in Business",
+      "anio": 2013,
+      "discografica": "Autoeditado",
+      "tipo": "estudio",
+      "producidoPorHyland": true,
+      "cancionMasEscuchada": "I Want You",
+      "cancionFavorita": "Strawberry Blond",
+      "descripcion": ""
+    },
+    {
+      "id": 3,
+      "titulo": "Bury Me at Makeout Creek",
+      "anio": 2014,
+      "discografica": "Double Double Whammy",
+      "tipo": "estudio",
+      "producidoPorHyland": true,
+      "cancionMasEscuchada": "First Love / Late Spring",
+      "cancionFavorita": "Townie",
+      "descripcion": ""
+    },
+    {
+      "id": 4,
+      "titulo": "Puberty 2",
+      "anio": 2016,
+      "discografica": "Dead Oceans",
+      "tipo": "estudio",
+      "producidoPorHyland": true,
+      "cancionMasEscuchada": "I Bet on Losing Dogs",
+      "cancionFavorita": "Your Best American Girl",
+      "descripcion": ""
+    },
+    {
+      "id": 5,
+      "titulo": "Be the Cowboy",
+      "anio": 2018,
+      "discografica": "Dead Oceans",
+      "tipo": "estudio",
+      "producidoPorHyland": true,
+      "cancionMasEscuchada": "Washing Machine Heart",
+      "cancionFavorita": "Nobody",
+      "descripcion": ""
+    },
+    {
+      "id": 6,
+      "titulo": "Laurel Hell",
+      "anio": 2022,
+      "discografica": "Dead Oceans",
+      "tipo": "estudio",
+      "producidoPorHyland": true,
+      "cancionMasEscuchada": "Love Me More",
+      "cancionFavorita": "Working for the Knife",
+      "descripcion": ""
+    },
+    {
+      "id": 7,
+      "titulo": "The Land Is Inhospitable and So Are We",
+      "anio": 2023,
+      "discografica": "Dead Oceans",
+      "tipo": "estudio",
+      "producidoPorHyland": true,
+      "cancionMasEscuchada": "My Love Mine All Mine",
+      "cancionFavorita": "Bug Like an Angel",
+      "descripcion": ""
+    },
+    {
+      "id": 8,
+      "titulo": "Nothing's About to Happen to Me",
+      "anio": 2026,
+      "discografica": "Dead Oceans",
+      "tipo": "estudio",
+      "producidoPorHyland": true,
+      "cancionMasEscuchada": "Where's My Phone?",
+      "cancionFavorita": "I'll Change for You",
+      "descripcion": ""
+    }
+  ]
+}
